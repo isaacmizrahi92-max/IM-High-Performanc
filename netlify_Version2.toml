@@ -1,0 +1,5 @@
+[build]
+  publish = "/"
+  functions = "netlify/functions"
+
+# If you later add a build step (framework), update publish and add a build command.
